@@ -22,3 +22,7 @@
 <p align="center">
 <a href="mailto:danhcodelabs@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/contact-mobile.svg"><img src="assets/contact.svg" width="100%" alt="Liên hệ: danhcodelabs@gmail.com. Tôi luôn sẵn sàng học hỏi và hợp tác."></picture></a>
 </p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=DAnhCodeLabs&label=L%C6%B0%E1%BB%A3t+xem+profile&color=3b4a99&style=for-the-badge" alt="Số lượt xem profile">
+</p>
