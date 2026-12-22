@@ -10,7 +10,7 @@
 
 <div align="center">
 
-### 🚀 Final-year Software Engineering Student × 💻 Aspiring Fullstack Developer  
+### 🚀 Software Engineering × 💻 Aspiring Fullstack Developer  
 *Hành trình xây dựng tương lai với công nghệ web hiện đại và mã nguồn mở*
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Passionate+about+Web+Development;Learning+Fullstack+JavaScript;Turning+Ideas+into+Web+Apps)](https://git.io/typing-svg)
@@ -27,9 +27,13 @@
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![React](https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/-Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/-Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![npm](https://img.shields.io/badge/-npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
 ### 🔧 Tools & IDEs  
@@ -43,10 +47,20 @@
 
 ---
 
+## 📂 Dự Án Nổi Bật
+
+| Dự án | Mô tả | Công nghệ |
+|-------|-------|-----------|
+| [**AutoAddSubtitleYoutube**](https://github.com/DAnhCodeLabs/AutoAddSubtitleYoutube) | Tiện ích Chrome nhập tiêu đề và mô tả đã dịch từ file Excel/CSV vào YouTube Studio | JavaScript, Chrome Extension (Manifest V3) |
+| [**docbooking**](https://github.com/DAnhCodeLabs/docbooking) | Hệ thống đặt lịch khám bệnh online, có trang quản trị và chatbot AI | React, Node.js, Express, MongoDB, Python |
+| [**ecommerce-shopee**](https://github.com/DAnhCodeLabs/ecommerce-shopee) | Website thương mại điện tử có giỏ hàng, voucher, flash sale, chat và trang quản trị | React, Node.js, Express, MongoDB, Socket.IO |
+
+---
+
 ## 🎯 Mục Tiêu Cá Nhân
 <div align="center">
 
-| 🔥 **Hiện đang làm**                 | 📘 **Đang học**               | 🎯 **Mục tiêu 2025**                  |
+| 🔥 **Hiện đang làm**                 | 📘 **Đang học**               | 🎯 **Mục tiêu**                  |
 |-------------------------------------|-------------------------------|---------------------------------------|
 | Dự án web thực tiễn                | Triển khai fullstack          | Trở thành lập trình viên fullstack   |
 | Luyện kỹ năng React & Node.js      | Xây dựng API với MongoDB      | Làm việc trong môi trường chuyên nghiệp |
@@ -63,14 +77,6 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=DAnhCodeLabs&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF" height="150"/>
 
-</div>
-
----
-
-## 📈 Biểu Đồ Đóng Góp
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DAnhCodeLabs&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B6B"/>
 </div>
 
 ---
@@ -125,16 +131,10 @@
   
   <!-- Social Links -->
   <div>
-    <h3>🔗 Kết Nối Trên Các Nền Tảng</h3>
+    <h3>🔗 Theo Dõi Tôi Trên GitHub</h3>
     <p>
-      <a href="https://github.com/yourusername">
+      <a href="https://github.com/DAnhCodeLabs">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1e2e"/>
-      </a>
-      <a href="https://linkedin.com/in/yourprofile">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e1e2e"/>
-      </a>
-      <a href="https://twitter.com/yourhandle">
-        <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=1e1e2e"/>
       </a>
     </p>
   </div>
