@@ -16,8 +16,7 @@
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DAnhCodeLabs&disable_animations=true&background=0e1430&border=2f3b78&border_radius=14&stroke=2f3b78&ring=ff7eb6&fire=ffb86b&currStreakNum=e6ebff&currStreakLabel=ff7eb6&sideNums=82cfff&sideLabels=e6ebff&dates=b6bfe8" height="180" alt="Số lượt đóng góp và chuỗi ngày đóng góp trên GitHub">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DAnhCodeLabs&disable_animations=true&layout=compact&bg_color=0e1430&border_color=2f3b78&border_radius=14&title_color=82cfff&text_color=e6ebff" height="180" alt="Ngôn ngữ sử dụng nhiều nhất trên GitHub">
+<picture><source media="(max-width: 640px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Hoạt động trên GitHub: tổng đóng góp, chuỗi ngày đóng góp, lịch đóng góp và ngôn ngữ sử dụng"></picture>
 </p>
 
 <p align="center">
